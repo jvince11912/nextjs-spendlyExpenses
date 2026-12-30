@@ -7,9 +7,14 @@ const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
 });
 
+
 export const metadata = {
-  title: "Spendly",
+  title: "JV Spendly",
   description: "Track your spending and stay on budget",
+  
+  icons: {
+    icon: "/logo.svg",
+  },
 };
 
 export default function RootLayout({ children }) {
