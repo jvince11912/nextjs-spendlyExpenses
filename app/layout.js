@@ -13,7 +13,7 @@ export const metadata = {
   description: "Track your spending and stay on budget",
   
   icons: {
-    icon: "/logo.svg",
+    icon: "/jv-logo.svg",
   },
 };
 
